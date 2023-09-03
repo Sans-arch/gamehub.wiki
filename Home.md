@@ -1,3 +1,5 @@
+# GameHub - Plataforma de Avaliação e Organização de Jogos
+
 ## Visão Geral
 O GameHub é uma plataforma online dedicada a entusiastas de jogos que desejam avaliar, organizar e compartilhar suas experiências com jogos. Nosso objetivo é fornecer uma plataforma centralizada onde os jogadores podem descobrir, avaliar e comentar sobre jogos, além de criar listas personalizadas para organizar seus títulos favoritos.
 
