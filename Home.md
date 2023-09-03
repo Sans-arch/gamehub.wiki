@@ -14,6 +14,12 @@ O GameHub é uma plataforma online dedicada a entusiastas de jogos que desejam a
 
 * **Pesquisa Avançada e Filtragem:** Uma poderosa ferramenta de pesquisa permite aos usuários encontrar jogos com base em vários critérios, como gênero, plataforma e desenvolvedor.
 
+## Objetivos do Projeto
+* Criar uma comunidade envolvente onde os jogadores possam compartilhar suas opiniões e descobrir novos jogos.
+* Fornecer uma interface intuitiva e agradável para avaliar e organizar jogos.
+* Integrar opções de autenticação com provedores externos para tornar o registro e o login convenientes.
+* Desenvolver um mecanismo de pesquisa eficiente para ajudar os usuários a encontrar jogos de acordo com seus interesses.
+
 
 ## Indice
 * [Arquivos e Documentos](https://github.com/Sans-arch/gamewiki/wiki/Arquivos-e-Documentos)
