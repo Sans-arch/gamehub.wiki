@@ -1,10 +1,11 @@
 # GameHub - Plataforma de Avaliação e Organização de Jogos
 
 <p align="center">
-  <img src="https://github.com/Sans-arch/gamehub/assets/69471715/d9edda2a-98f8-4d21-bd94-c61fb4edee86" alt="Sublime's custom image"/>
+  <img src="https://github.com/Sans-arch/gamehub/assets/69471715/2c8642cc-90ab-4413-a4b3-1a02df840a99" alt="Sublime's custom image"/>
 </p>
 
 ## Visão Geral
+
 O GameHub é uma plataforma online dedicada a entusiastas de jogos que desejam avaliar, organizar e compartilhar suas experiências com jogos. Nosso objetivo é fornecer uma plataforma centralizada onde os jogadores podem descobrir, avaliar e comentar sobre jogos, além de criar listas personalizadas para organizar seus títulos favoritos.
 
 ## Identificação do Problema que Será Abordado:
