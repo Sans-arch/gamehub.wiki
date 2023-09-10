@@ -43,3 +43,4 @@ Nossa plataforma visa proporcionar uma experiência completa para os jogadores, 
 
 ## Indice
 * [Arquivos e Documentos](https://github.com/Sans-arch/gamewiki/wiki/Arquivos-e-Documentos)
+* [Organização dos pacotes](https://github.com/Sans-arch/gamehub/wiki/Organiza%C3%A7%C3%A3o-dos-pacotes-e-projeto)
