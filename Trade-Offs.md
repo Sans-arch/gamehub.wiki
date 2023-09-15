@@ -5,7 +5,8 @@ Trade-off: Priorizar o desempenho da aplicação pode resultar em tempos de resp
 Decisão: Você pode otimizar o desempenho para atender a um grande número de usuários simultâneos, mas isso pode exigir recursos de servidor mais poderosos.
 
 ### Recursos vs. Prazo:
-Trade-off: Ter mais recursos para desenvolver recursos adicionais pode aumentar a qualidade do projeto, mas também pode estender o prazo de entrega.  
+Trade-off: Ter mais recursos para desenvolver recursos adicionais pode aumentar a qualidade do projeto, mas também pode estender o prazo de entrega. 
+ 
 Decisão: Você pode alocar recursos adicionais para implementar recursos avançados, mas isso pode atrasar o lançamento da aplicação.
 
 ### Segurança vs. Usabilidade:
