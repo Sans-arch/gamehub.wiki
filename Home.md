@@ -52,7 +52,7 @@ Nossa plataforma visa proporcionar uma experiência completa para os jogadores, 
 Iremos trabalhar orientado a features, então cada feature será uma nova branch no qual após homologação e aprovação, será mergeada com a branch main/master do projeto.
 * Gestão de demandas e chamados?:  
 A gestão das demandas a serem realizadas e dos chamado a serem analisados será feito tudo via Trello, cada chamado ou nova demanda a ser desenvolvida será uma nova branch que será mergeada com a main após ser homologada e aprovada.
-* Como irá ocorrer a publicação?
+* Como irá ocorrer a publicação?  
 A publicação do projeto será realizada quando uma release estável estiver disponível, a ideia é montar uma pipeline de CI/CD para automatizar as entregas e facilitar o processo de desenvolvimento.
 
 
