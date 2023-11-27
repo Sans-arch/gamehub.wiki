@@ -53,9 +53,7 @@ Iremos trabalhar orientado a features, então cada feature será uma nova branch
 * Gestão de demandas e chamados?:  
 A gestão das demandas a serem realizadas e dos chamado a serem analisados será feito tudo via Trello, cada chamado ou nova demanda a ser desenvolvida será uma nova branch que será mergeada com a main após ser homologada e aprovada.
 * Como irá ocorrer a publicação?  
-A publicação do projeto será realizada quando uma release estável estiver disponível, a ideia é montar uma pipeline de CI/CD para automatizar as entregas e facilitar o processo de desenvolvimento.
-
-
+A publicação do projeto será realizada quando uma release estável estiver disponível, será montada uma pipeline de CI/CD para automatizar as entregas e deploy na AWS, tanto do front-end quanto do back-end.
 
 ## Indice
 * [Arquivos e Documentos](https://github.com/Sans-arch/gamewiki/wiki/Arquivos-e-Documentos)
