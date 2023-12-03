@@ -4,7 +4,7 @@
 ![image](https://github.com/Sans-arch/gamewiki/assets/69471715/96632eb4-929e-4c0f-a594-1599d32a2a64)
 
 ### Visão de Containeres
-![image](https://github.com/Sans-arch/gamewiki/assets/69471715/0173575b-5ba2-4f6e-aa53-b10c7b91987b)
+![Diagrama C4](https://github.com/Sans-arch/gamehub/assets/69471715/6d4ecb5e-70af-44b1-bcd4-31c54c769258)
 
 # Diagrama de Casos de Uso
 ![image](https://github.com/Sans-arch/gamehub/assets/69471715/dd089e9e-9ad3-443e-98e8-842f98a4fa83)
